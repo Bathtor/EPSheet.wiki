@@ -1,4 +1,4 @@
-Skills are separated into Active and Knowledge skills, which Active skills having multiple sub-categories like Combat, Social, etc.
+Skills are separated into Active and Knowledge skills, where Active skills having multiple sub-categories like Combat, Social, etc.
 
 ### Skill Total Calculation
 The sheet calculates skill totals slightly differently than the rulebooks or the [Character Creator](https://www.cd-net.net/ep-character-creator/Creator/version4/index.php), for example, do. However, you can achieve the same results on the sheet as with the rulebook approach, you just have to enter values slightly differently.
