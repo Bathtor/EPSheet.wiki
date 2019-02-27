@@ -30,7 +30,7 @@ It is recommended that you use the `Generate Default Skills` button instead of e
 
 This will generate the full set of available EP skills with `???` as a placeholder for where skill field decisions must be taken.
 
-**Note** that the `Generate Default Skills` skills button can be pressed again once it is finished executing, to generate more instances of all the skills the `???` placeholder.
+**Note** that the `Generate Default Skills` skills button can be pressed again once it is finished executing, to generate more instances of all the skills with the `???` placeholder.
 
 #### Sorting
 You can choose to organise your skills by Name only (ascending), Aptitude and then Name (ascending), or Category and then Name (ascending) by making the appropriate selection in the Sort By dropdown. The Sort Now button will initiate sorting.
