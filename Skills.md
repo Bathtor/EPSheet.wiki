@@ -49,3 +49,6 @@ The following workflow is my personal recommendation for importing Characters pr
 7. (Optional) Clean up skills you don't need or can't use, such as Field Skills that still have the `???` placeholder (unless you don't have any version of that field skill, then maybe you want to keep one instance), no-defaulting skills you have no ranks in (particularly Psi category skills if you are not an async), Exotic Weapon Skills, Networking skills your game isn't using (e.g., Gatecrashing), etc.
 
 If you accidentally delete a skill you actually did need, you can always generate it again with the `Generate Default Skills` button. It won't override existing skills.
+
+#### Importing Individual Skills
+If you are using the companion script in at least [version 0.9.0](https://github.com/Bathtor/EPSheet/releases/tag/script-v0.9.0) together with the [compendium v4.0.0](https://github.com/Bathtor/EPCompendium/releases/tag/v4.0.0) or later, you can also import individual skill entries via search (e.g., `!epcompendium-data --search <the skill you are looking for> --name-only --rank`) or [macro](https://github.com/Bathtor/EPCompendium/releases/download/v4.0.0/ep-compendium-macros-v4.0.0.md). This can be more convenient if you are acquiring a new skill later in a game and you don't want to go through step 7 from above again after generating way more skills that you need.
