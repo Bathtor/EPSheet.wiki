@@ -4,7 +4,7 @@
 While the rules are not very explicit about this, it is rather reasonable that your reputation would apply to a specific identity only, unless the connection between two identities is public knowledge (e.g., like a pseudonym).
 Thus the EP sheet tracks reputation, favours, and even credits for each identity separately.
 
-If you prefer with a simpler system where reputations, favours, and credits are global, you are free to ignore them on other identities.
+If you prefer to play with a simpler system where reputations, favours, and credits are global, you are free to ignore them on other identities.
 
 ## Custom Reputation Networks
 Since version `1.11.0` the sheet allows users to specify custom names for reputation networks. This is meant both as a way to allow the reputation networks in play to be adapted to a specific campaign, and to add additional networks, if desired. As the reputation table doesn't allow adding of additional rows, to add more networks, simply add another identity with the same name (maybe followed by the word "continued") and rename the networks for that specific identity. While the latter is clearly not the most convenient method, Roll20 limitations on nesting of repeating sections don't offer a great alternative at this point.
