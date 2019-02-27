@@ -42,7 +42,7 @@ Supported Formats
 #### Comma Separated List
 ##### Examples
 - `+30 Beam Weapons skill`
-- `-5 Beam Weapons (Underwater)`
+- `-5 Academics (Plasma Physics)`
 
 ##### Interpretation
 Assign given value to the named Skill (with field, if given) after it, and ignore all unspecified Skills.
@@ -57,8 +57,8 @@ Assign given value to the named Skill (with field, if given) after it, and ignor
 ```
 ```json
 {
-  "skill": "Beam Weapons",
-  "field": "Underwater",
+  "skill": "Academics",
+  "field": "Plasma Physics",
   "mod": -5
 }
 ```
